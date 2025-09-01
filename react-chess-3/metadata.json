@@ -1,0 +1,5 @@
+{
+  "name": "Copy of React Chess 3",
+  "description": "A fully functional two-player chess game built with React, TypeScript, and Tailwind CSS. It features a beautiful, intuitive interface, complete with move validation, check/checkmate detection, captured piece tracking, and pawn promotion.",
+  "requestFramePermissions": []
+}
